@@ -11,9 +11,24 @@ env/
 venv/
 ENV/
 
-# MuJoCo / Caches
+# MuJoCo / Caches / Testing
 *.log
 .pytest_cache/
+
+# Credentials / Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary Scratch, Academic Report & Local Benchmarks
+scratch/
+final_report/
+gbu_logo.png
+gbu_seal.png
+gbu_seal_hi.png
+results/chunked_h50_benchmark.json
+results/h10_chunked_contention.json
 
 # IDE / System
 .vscode/
