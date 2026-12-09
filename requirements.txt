@@ -1,15 +1,13 @@
 # SAWM - Safety-Aware World Model
-# Milestone 1: Minimal Simulation Dependencies
-# Python 3.11.9 | Windows 11
+# Verified Dependencies (Python 3.11+)
 
-# Core simulation & Deep Learning
+# Core Simulation & Physics
 mujoco>=4.0.0
 numpy>=1.26.0
 PyYAML>=6.0
+
+# World Model & Predictive Safety Heads
 torch>=2.5.0
 
-# Note: Additional dependencies will be added in later milestones:
-# - PyTorch (M4: World Model)
-# - Streamlit, Plotly (M7: Dashboard)
-# - Pandas, Matplotlib (M6: Evaluation)
-# - pytest (Testing)
+# Automated Testing
+pytest>=7.0.0
